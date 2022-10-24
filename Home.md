@@ -10,6 +10,12 @@
 * 프로젝트 소개
 * 작품의 개발 배경 및 필요성 
 * 작품의 특징 및 장점
+## [아키텍처 설계](https://github.com/checkmate2022/Backend/wiki/%EC%95%84%ED%82%A4%ED%85%8D%EC%B2%98-%EC%84%A4%EA%B3%84)
+* [서비스 구성도](https://github.com/checkmate2022/Backend/wiki/%EC%95%84%ED%82%A4%ED%85%8D%EC%B2%98-%EC%84%A4%EA%B3%84#%EC%84%9C%EB%B9%84%EC%8A%A4-%EA%B5%AC%EC%84%B1%EB%8F%84)
+* [서비스 흐름도](https://github.com/checkmate2022/Backend/wiki/%EC%95%84%ED%82%A4%ED%85%8D%EC%B2%98-%EC%84%A4%EA%B3%84#%EC%84%9C%EB%B9%84%EC%8A%A4-%ED%9D%90%EB%A6%84%EB%8F%84)
+* * [아바타 생성](https://github.com/checkmate2022/Backend/wiki/%EC%95%84%ED%82%A4%ED%85%8D%EC%B2%98-%EC%84%A4%EA%B3%84#%EC%95%84%EB%B0%94%ED%83%80-%EC%83%9D%EC%84%B1)
+* * [화상회의](https://github.com/checkmate2022/Backend/wiki/%EC%95%84%ED%82%A4%ED%85%8D%EC%B2%98-%EC%84%A4%EA%B3%84#%ED%99%94%EC%83%81%ED%9A%8C%EC%9D%98)
+* * [알림](https://github.com/checkmate2022/Backend/wiki/%EC%95%84%ED%82%A4%ED%85%8D%EC%B2%98-%EC%84%A4%EA%B3%84#%EC%95%8C%EB%A6%BC)
 ## 요구사항 분석
 * 요구사항 정의서
 * 유즈케이스
