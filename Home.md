@@ -6,10 +6,10 @@
 |김지윤|프론트엔드, 인공지능(이모티콘, DualStyleGan 서버 연동) |
 |박지혜|안드로이드, 백엔드, 인공지능(DualStyleGan 서버 연동, 챗봇)|
 |안효원|인공지능(DualStyleGan 학습, 이모티콘)|
-## 프로젝트
-* 프로젝트 소개
-* 작품의 개발 배경 및 필요성 
-* 작품의 특징 및 장점
+## [프로젝트](https://github.com/checkmate2022/Backend/wiki/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8)
+* [프로젝트 소개](https://github.com/checkmate2022/Backend/wiki/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8#%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EC%86%8C%EA%B0%9C)
+* [작품의 개발 배경 및 필요성](https://github.com/checkmate2022/Backend/wiki/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8#%EC%9E%91%ED%92%88%EC%9D%98-%EA%B0%9C%EB%B0%9C-%EB%B0%B0%EA%B2%BD-%EB%B0%8F-%ED%95%84%EC%9A%94%EC%84%B1)
+* [작품의 특징 및 장점](https://github.com/checkmate2022/Backend/wiki/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8#%EC%9E%91%ED%92%88%EC%9D%98-%ED%8A%B9%EC%A7%95-%EB%B0%8F-%EC%9E%A5%EC%A0%90)
 ## [아키텍처 설계](https://github.com/checkmate2022/Backend/wiki/%EC%95%84%ED%82%A4%ED%85%8D%EC%B2%98-%EC%84%A4%EA%B3%84)
 * [서비스 구성도](https://github.com/checkmate2022/Backend/wiki/%EC%95%84%ED%82%A4%ED%85%8D%EC%B2%98-%EC%84%A4%EA%B3%84#%EC%84%9C%EB%B9%84%EC%8A%A4-%EA%B5%AC%EC%84%B1%EB%8F%84)
 * [서비스 흐름도](https://github.com/checkmate2022/Backend/wiki/%EC%95%84%ED%82%A4%ED%85%8D%EC%B2%98-%EC%84%A4%EA%B3%84#%EC%84%9C%EB%B9%84%EC%8A%A4-%ED%9D%90%EB%A6%84%EB%8F%84)
