@@ -1,11 +1,4 @@
 # [체크메이트](https://github.com/checkmate2022/Backend/wiki)
-## 팀원 
-|팀원|역할|
-|---|---|
-|문지언|팀장(PM), 백엔드, 인공지능(DualStyleGan 서버 연동, 이미지 애니메이션)|
-|김지윤|프론트엔드, 인공지능(이모티콘, DualStyleGan 서버 연동) |
-|박지혜|안드로이드, 백엔드, 인공지능(DualStyleGan 서버 연동, 챗봇)|
-|안효원|인공지능(DualStyleGan 학습, 이모티콘)|
 ## [프로젝트](https://github.com/checkmate2022/Backend/wiki/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8)
 * [프로젝트 소개](https://github.com/checkmate2022/Backend/wiki/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8#%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EC%86%8C%EA%B0%9C)
 * [작품의 개발 배경 및 필요성](https://github.com/checkmate2022/Backend/wiki/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8#%EC%9E%91%ED%92%88%EC%9D%98-%EA%B0%9C%EB%B0%9C-%EB%B0%B0%EA%B2%BD-%EB%B0%8F-%ED%95%84%EC%9A%94%EC%84%B1)
