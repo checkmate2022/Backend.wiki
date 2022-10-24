@@ -7,10 +7,9 @@
 |박지혜|안드로이드, 백엔드, 인공지능(DualStyleGan 서버 연동, 챗봇)|
 |안효원|인공지능(DualStyleGan 학습, 이모티콘)|
 ## 프로젝트
-* [프로젝트 소개]()
-* 추진배경 및 필요성
-* [특장점]()
-* [기대효과]()
+* 프로젝트 소개
+* 작품의 개발 배경 및 필요성 
+* 작품의 특징 및 장점
 ## 요구사항 분석
 * [요구사항 정의서](https://github.com/Dining-together/Backend/wiki/%EC%9A%94%EA%B5%AC%EC%82%AC%ED%95%AD-%EC%A0%95%EC%9D%98%EC%84%9C)
 * [유즈케이스](https://github.com/Dining-together/Backend/wiki/%EC%9C%A0%EC%A6%88%EC%BC%80%EC%9D%B4%EC%8A%A4)
